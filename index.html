@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab Maya SMA: Asam–Basa & Simulasi Gunung Berapi Mini</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- HEADER & NAVIGASI UTAMA -->
+  <header class="sticky top-0 z-40 bg-slate-900 text-white border-b border-slate-800 shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 cursor-pointer" onclick="switchTab('materi')">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-rose-500 via-amber-500 to-orange-500 flex items-center justify-center text-xl shadow-md">
+          ⚗️
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-extrabold text-base sm:text-lg tracking-tight">Lab Maya SMA</span>
+            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40">
+              Kimia Kelas XI
+            </span>
+          </div>
+          <p class="text-xs text-slate-300">Asam–Basa & Simulasi Gunung Berapi Mini</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="btn-bgm" type="button" onclick="toggleBgm()" class="px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 flex items-center gap-1.5">
+          <span id="bgm-icon">🎵</span>
+          <span id="bgm-label">Putar Musik</span>
+        </button>
+        <button id="btn-narrator" type="button" onclick="toggleNarrator()" class="px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer bg-emerald-600 hover:bg-emerald-500 text-white shadow-xs flex items-center gap-1.5">
+          <span id="narrator-icon">🗣️</span>
+          <span id="narrator-label">Narator Aktif</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-slate-950/70 border-t border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 py-2 flex flex-wrap items-center gap-2">
+        <button id="tab-materi" type="button" onclick="switchTab('materi')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-rose-600 text-white">
+          1. 📚 Materi Lengkap
+        </button>
+        <button id="tab-simulasi" type="button" onclick="switchTab('simulasi')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-slate-800 text-slate-300 hover:bg-slate-700">
+          2. 🌋 Lab Gunung Berapi
+        </button>
+        <button id="tab-ph" type="button" onclick="switchTab('ph')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-slate-800 text-slate-300 hover:bg-slate-700">
+          3. 🧪 Cek pH & Warna
+        </button>
+        <button id="tab-kuis" type="button" onclick="switchTab('kuis')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-slate-800 text-slate-300 hover:bg-slate-700">
+          4. 📝 Latihan Soal
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main id="main-content" class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 relative z-10">
+    <!-- Dirender dinamis oleh JavaScript -->
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white/90 backdrop-blur border-t border-amber-200/80 py-4 px-4 text-center text-xs text-slate-600 relative z-10">
+    Lab Maya SMA • Modul Interaktif Kesetimbangan Ion & Larutan Asam–Basa (Studi Kasus Reaksi CH<sub>3</sub>COOH + NaHCO<sub>3</sub>)
+  </footer>
+
+  <!-- NOTIFIKASI TOAST -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-xs sm:text-sm font-semibold">
+    <span id="toast-icon">ℹ️</span>
+    <span id="toast-msg">Pesan</span>
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script src="js/data.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
