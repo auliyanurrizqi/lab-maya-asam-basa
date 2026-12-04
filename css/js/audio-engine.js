@@ -1,6 +1,3 @@
-// =========================================================================
-// SISTEM AUDIO (MUSIK LATAR WEB AUDIO API & NARATOR TEXT-TO-SPEECH)
-// =========================================================================
 let audioCtx = null;
 let bgmTimer = null;
 let bgmStep = 0;
