@@ -5,15 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lab Maya SMA: Asam–Basa & Simulasi Gunung Berapi Mini</title>
 
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
 
-  <!-- HEADER & NAVIGASI -->
+  <!-- HEADER & NAVIGASI UTAMA -->
   <header class="sticky top-0 z-40 bg-slate-900 text-white border-b border-slate-800 shadow-md">
     <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3 cursor-pointer" onclick="switchTab('materi')">
@@ -62,24 +67,22 @@
   </header>
 
   <!-- KONTEN UTAMA -->
-  <main id="main-content" class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 relative z-10"></main>
+  <main id="main-content" class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 relative z-10">
+    <!-- Dirender dinamis oleh JavaScript -->
+  </main>
 
   <!-- FOOTER -->
   <footer class="bg-white/90 backdrop-blur border-t border-amber-200/80 py-4 px-4 text-center text-xs text-slate-600 relative z-10">
     Lab Maya SMA • Modul Interaktif Kesetimbangan Ion & Larutan Asam–Basa (Studi Kasus Reaksi CH<sub>3</sub>COOH + NaHCO<sub>3</sub>)
   </footer>
 
-  <!-- TOAST -->
+  <!-- NOTIFIKASI TOAST -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-xs sm:text-sm font-semibold">
     <span id="toast-icon">ℹ️</span>
     <span id="toast-msg">Pesan</span>
   </div>
 
-  <!-- URUTAN SCRIPT HARUS BERURUTAN -->
-  <script src="js/state-data.js"></script>
-  <script src="js/audio-engine.js"></script>
-  <script src="js/chemistry-calc.js"></script>
-  <script src="js/ui-render.js"></script>
-  <script src="js/main.js"></script>
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
 </body>
 </html>
